@@ -56,6 +56,12 @@ html.in-landing{scroll-behavior:smooth;scroll-padding-top:84px}
 .lp-facts li{display:flex;align-items:center;gap:.5em}
 .lp-facts svg{width:16px;height:16px;flex:none;fill:none;stroke:var(--lp-em);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 
+/* ---- Marca de agua ---- */
+.lp-hero{position:relative;isolation:isolate}
+.lp-hero::before{content:"VillanuevaCorp";content:"VillanuevaCorp" / "";position:absolute;inset:0;z-index:-1;display:flex;align-items:center;justify-content:center;
+  font:700 min(11vw,10rem)/1 var(--lp-display);letter-spacing:.02em;white-space:nowrap;color:var(--ac);opacity:.07;transform:rotate(-24deg);pointer-events:none;user-select:none}
+@media(max-width:960px){.lp-hero::before{bottom:auto;height:36rem;font-size:13vw;transform:rotate(-40deg)}}
+
 /* ---- Composición visual del hero ----
    Todo se mide en "em" y el tamaño base sigue al ancho del contenedor,
    así la composición escala completa en celular, tablet y escritorio. */
